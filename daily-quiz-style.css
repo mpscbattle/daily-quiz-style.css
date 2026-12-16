@@ -100,12 +100,18 @@
   margin-bottom: 10px;
 }
 
+/* Question Text Box Styling */
 .g-question {
   font-size: 18px;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.55;
   margin-bottom: 18px;
   color: #1f1f1f;
+  background: #f8fafd;
+  border: 1.5px solid #d2e3fc;
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 4px rgba(11, 87, 208, 0.05);
 }
 
 .g-options {
